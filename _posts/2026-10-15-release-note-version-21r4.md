@@ -1,13 +1,22 @@
 ---
 layout: fix
 title: "4D 21r4 修正リスト"
-date: 2026-10-15 08:00:00
+date: 2026-10-23 08:00:00
 categories: 修正リスト
 tags: 21r4
-build: 100208
+build: 100211
 version: "21r4"
 permalink: /2026/288/:slug/
 ---
+
+* ACI0106590 日付型のプロパティを日付型の演算式に記述した場合，シンタックスエラーが返されました。`Date`関数で明示的にキャストすれば問題ありません。
+
+```4d
+var $days : Integer
+var $object : Object
+$object:={date: Current date}
+$days:=Current date-$object.date
+```
 
 * ACI0106506 Windows版のみ。マルチディスプレイの配置を変更した場合，プロパティリストがスクリーンの表示領域外にとどまることがありました。
 
