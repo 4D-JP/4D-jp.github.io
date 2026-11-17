@@ -9,6 +9,12 @@ type: page
 * content
 {:toc}
 
+## 21r5 # {#v21r5}
+
+* <i class="fa fa-download" aria-hidden="true"></i> [**テキストエリアと入力オブジェクト: 縦揃えとパディング**](https://github.com/4D-JP/HDI/releases/download/21r5/HDI_FormObj_VericalAlignAndPadding.zip)<span id="21-5-1"></span><br />
+テキストエリアや入力オブジェクトで垂直方向の配置（縦揃え）やパディングを簡単に調整できるようになりました。パディングと縦揃えはフォームのJSONソース、CSS、プロパティリストによって設定できるほか、新しいコマンド[OBJECT SET VERTICAL ALIGNMENT](https://developer.4d.com/docs/ja/commands/object-set-vertical-alignment)および[OBJECT SET PADDING](https://developer.4d.com/docs/ja/commands/object-set-padding)を使って設定することもできます。<br />
+　　<i class="fa fa-external-link" aria-hidden="true"></i> ブログ記事: [パディングと縦揃え: 入力フィールドやテキストエリア内のテキスト配置を微調整](https://blog.4d.com/ja/padding-and-vertical-alignment-fine-tune-text-placement-in-inputs-and-text-areas/)<br />
+
 ## 21r4 # {#v21r4}
 
 * <i class="fa fa-download" aria-hidden="true"></i> [**Apple 作文ツールへのアクセス**](https://github.com/4D-JP/HDI/releases/download/21r4/HDI_Writing_Tools_Text_Widgets.zip)<span id="21-4-3"></span><br />
