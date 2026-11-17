@@ -1,7 +1,7 @@
 ---
 layout: fix
 title: "4D 21r4 Hotfix 1 修正リスト"
-date: 2026-11-11 08:00:00
+date: 2026-11-06 08:00:00
 categories: 修正リスト
 tags: 21r4
 build: 100224
